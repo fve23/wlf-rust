@@ -1,0 +1,19 @@
+[package]
+name = "wlf"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+license = "MIT"
+description = "Reader for QuestaSim/ModelSim .wlf waveform files"
+repository = "https://github.com/fve23/wlf-rust"
+keywords = ["wlf", "waveform", "questasim", "modelsim", "parser"]
+categories = ["parser-implementations"]
+
+[dependencies]
+# Zero-dependency core by design
+
+[features]
+default = []
+render = []
+
+[workspace]
